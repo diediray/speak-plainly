@@ -24,9 +24,13 @@ The host selects skills from their descriptions. Installation makes the skill av
 
 ## Install
 
+**Current package: the 2026-11-09 core instructions, plus the approved Bioinformatics Collaboration connection.** The later fusion and local development drafts are not included.
+
 **With Codex:** give Codex this repository's address and ask it to use `$skill-installer` to install `skills/useful-judgment`.
 
-**Manually:** [download the current repository ZIP](https://github.com/diediray/speak-plainly/archive/refs/heads/main.zip), then copy `skills/useful-judgment` from the extracted repository into your skills directory. Keep the existing installation location when updating.
+**Manually:** [download the current skill package](https://raw.githubusercontent.com/diediray/speak-plainly/main/downloads/useful-judgment-nov9-with-bioinformatics-link.zip) and copy the extracted `useful-judgment` folder into your skills directory. Or [download the current repository ZIP](https://github.com/diediray/speak-plainly/archive/refs/heads/main.zip) and use `skills/useful-judgment`. Keep the existing installation location when updating.
+
+Tagged releases retain their original contents. Use the current installation links above for the restored version.
 
 ## How it works
 
@@ -38,7 +42,7 @@ The host selects skills from their descriptions. Installation makes the skill av
 - Review answers, notes, captions, and text inside figures for added information. Remove self-commentary and production notes that add no facts, explanation, judgment, or practical use; retain useful methods and conditions.
 - Merge repeated wording by its function, keeping useful conditions, transitions, and relationships.
 
-The core instructions cover everyday answers and collaboration. Editing, revision, and detailed examples are loaded when relevant. Separate review is used when the content needs it.
+The core instructions cover everyday answers and collaboration. Evidence, reply-editing methods, and examples are loaded when relevant.
 
 ## Research with Bioinformatics Collaboration
 
@@ -46,15 +50,13 @@ For biomedical and bioinformatics work, pair Speak Plainly with **[Bioinformatic
 
 When both are installed, either skill can bring in the other for the current research task. Already-read instructions are reused. Speak Plainly keeps its existing scope for other work.
 
-**[Download both together](https://github.com/diediray/bioinformatics-collaboration/releases/latest)**, or follow the [installation instructions](https://github.com/diediray/bioinformatics-collaboration#get-started).
+**[Download both together](https://raw.githubusercontent.com/diediray/bioinformatics-collaboration/main/downloads/bioinformatics-collaboration-with-speak-plainly-nov9.zip)**, or follow the [installation instructions](https://github.com/diediray/bioinformatics-collaboration#get-started).
 
 ## Contents
 
 - [Core instructions](skills/useful-judgment/SKILL.md)
 - [Let evidence change the decision](skills/useful-judgment/references/evidence-to-decision.md)
 - [Editing method](skills/useful-judgment/references/reply-editing.md)
-- [Editing scope](skills/useful-judgment/references/editing-guide.md)
-- [Revision and selective undo](skills/useful-judgment/references/revision.md)
 - [Examples](skills/useful-judgment/references/accepted-examples.md)
 - [Evaluation notes](EVALUATION.md)
 - [Changelog](CHANGELOG.md)
@@ -65,7 +67,7 @@ Bring a concrete example: the request, the actual answer, and what it missed or 
 
 ## Source and adaptation
 
-The editing foundation adapts [MrGeDiao/shuorenhua](https://github.com/MrGeDiao/shuorenhua), with Speak Plainly's methods for judgment, continued work, and removing empty caveats. Both contributions are retained under the [MIT license](LICENSE).
+The current skill restores Speak Plainly's 2026-11-09 judgment and reply-editing methods. Earlier fusion versions adapted [MrGeDiao/shuorenhua](https://github.com/MrGeDiao/shuorenhua); their history and copyright notices are retained under the [MIT license](LICENSE).
 
 ## License
 
