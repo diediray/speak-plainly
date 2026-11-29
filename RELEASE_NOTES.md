@@ -1,3 +1,11 @@
+# Speak Plainly v1.2.1 — 2026-11-29
+
+在相关生物医学研究与生信任务中，接上已安装的生信协作，并沿用已经读过的内容。说人话原有触发描述和通用任务范围保持原样。
+
+中英文介绍页增加[生信协作入口](https://github.com/diediray/bioinformatics-collaboration)，提供v1.2.1独立包与[双技能安装包](https://github.com/diediray/bioinformatics-collaboration/releases/latest)。原有编辑方法及上游署名继续保留。
+
+---
+
 # Speak Plainly · 说人话 — 2026-11-22
 
 The current main branch combines the shuorenhua editing foundation with Speak Plainly's judgment and collaboration methods.

@@ -42,6 +42,14 @@
 
 主说明用于日常回答和协作，编辑、修订及详细示例按任务读取。需要同时核对复杂关系或关联改动时，再使用独立校订。
 
+## 与生信协作一起开展研究
+
+生物医学研究与生信分析任务中，可以搭配 **[生信协作](https://github.com/diediray/bioinformatics-collaboration)**。说人话参与理解问题、依据证据作判断和清楚表达；生信协作进一步接上研究分工、科学结果审阅与分析执行。
+
+两份安装后，可以从任一技能接上当前研究任务，已读过的内容继续沿用。说人话在其他任务中的适用范围保持原样。
+
+**[下载双技能安装包](https://github.com/diediray/bioinformatics-collaboration/releases/latest)**，或查看[安装说明](https://github.com/diediray/bioinformatics-collaboration/blob/main/README.zh-CN.md#开始使用)。
+
 ## 文件
 
 - [技能主体](skills/useful-judgment/SKILL.md)

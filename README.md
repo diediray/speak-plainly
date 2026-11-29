@@ -40,6 +40,14 @@ The host selects skills from their descriptions. Installation makes the skill av
 
 The core instructions cover everyday answers and collaboration. Editing, revision, and detailed examples are loaded when relevant. Separate review is used when the content needs it.
 
+## Research with Bioinformatics Collaboration
+
+For biomedical and bioinformatics work, pair Speak Plainly with **[Bioinformatics Collaboration](https://github.com/diediray/bioinformatics-collaboration)**. Speak Plainly helps understand the question, reason from evidence, and communicate clearly; the companion skill adds research-specific collaboration, scientific review, and analysis execution.
+
+When both are installed, either skill can bring in the other for the current research task. Already-read instructions are reused. Speak Plainly keeps its existing scope for other work.
+
+**[Download both together](https://github.com/diediray/bioinformatics-collaboration/releases/latest)**, or follow the [installation instructions](https://github.com/diediray/bioinformatics-collaboration#get-started).
+
 ## Contents
 
 - [Core instructions](skills/useful-judgment/SKILL.md)
